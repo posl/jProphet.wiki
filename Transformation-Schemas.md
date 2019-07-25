@@ -1,0 +1,7 @@
+- Condition Refinement
+- Condition Introduction
+- Conditional Control Flow Introduction
+    - if return, if break, ...
+- Insert Initialization
+- Value Replacement
+- Copy and Replace 
