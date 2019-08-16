@@ -1,3 +1,5 @@
+いわゆるテンプレートの種類一覧
+
 - Condition Refinement
     - 条件式の修正
 - Condition Introduction
