@@ -1,3 +1,5 @@
+- Gradle
+  - [Gradle使い方メモ](https://qiita.com/opengl-8080/items/4c1aa85b4737bd362d9e) #Qiita
 - JavaParser
   - [JavaParser 使い方メモ](https://qiita.com/opengl-8080/items/50ddee7d635c7baee0ab) #Qiita
 - テスト
