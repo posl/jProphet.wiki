@@ -2,6 +2,7 @@
 https://hub.docker.com/r/shuto410/jprophet
 
 ### Dockerfile
+色々雑なので調整したい
 ```
 FROM ubuntu:18.04
 
